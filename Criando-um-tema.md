@@ -15,6 +15,6 @@ Exemplo:
 ```
 
 ## Começando a criar meu tema!
-* Após ter adicionado seu tema na lista de temas, vá até a pasta `public` do [frontend](frontend/public) e crie uma cópia da pasta [frontend/public/themes/default](default) e altere o nome da mesma para o nome do identificador do seu tema anteriormente definido, faça o mesmo para o arquivo [default.css](frontend/public/themes/default.css).
+* Após ter adicionado seu tema na lista de temas, vá até a pasta [public](frontend/public) do frontend e crie uma cópia da pasta [default](frontend/public/themes/default) e altere o nome da mesma para o nome do identificador do seu tema anteriormente definido, faça o mesmo para o arquivo [default.css](frontend/public/themes/default.css).
 * Após isso na pasta que você copiou irá possuir as imagens do sistema, lembre que ao edita-la é necessário que o nome e a extensão do arquivo permaneça a mesma.
 * E no .css que você copiou você irá editar o estilo do tema.
